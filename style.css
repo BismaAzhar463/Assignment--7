@@ -337,6 +337,11 @@ form {
     padding-top: 200px;
     
 }
+.home .content span{
+    color: orange;
+}
+
+
 @media (max-width: 450px) {
     .home .content h5 {
         font-size: 25px;
@@ -1022,17 +1027,8 @@ element.style {
 #footer h1 span {
     color: orange;
 }
-.social-link i {
-    padding: 10px;
-    border-radius: 5px;
-    font-size: 20px;
-    background: black;
-    color: white;
-    margin-left: 10px;
-    margin-bottom: 10px;
-    cursor: pointer;
-    transition: 0.5s ease;
-}
+
+
 a {
     color: rgba(var(--bs-link-color-rgb), var(--bs-link-opacity, 1));
     text-decoration: underline;
@@ -1120,3 +1116,4 @@ button, input, optgroup, select, textarea {
     font-size: inherit;
     line-height: inherit;
 }
+
